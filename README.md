@@ -1,5 +1,8 @@
 # Systematic review spatial transcriptomics
+
 This repository contains the used scripts for the analyses performed in the systematic review of sequencing-based spatial transcriptomics platforms.
+
+Per platform, a custom script was created that calculates the number of UMIs and genes per spot as well as the number of UMIs per gene and in how many spots this gene was picked up. These scripts are located in the folder 'Platform_scripts'.
 
 ## Part 1: Calculation & data-analysis of the normalized capture performance metric.
 
@@ -16,7 +19,7 @@ This repository contains the used scripts for the analyses performed in the syst
 
 ## Part 2: Calculation & data-analysis of the captured genes.
 
-**Platform_scripts:** Per platform, a custom script was created that calculates the number of UMIs and genes per spot as well as the number of UMIs per gene and in how many spots this gene was picked up. These scripts are located in the folder 'Platform_scripts'.
+**Gene summary files:** The gene information summary files as input for the scripts will be uploaded elsewhere.
 
 **Gene_metric/gene_correlation:** Contains the scripts used to calculate the pairwise correlations between samples and summarise per platform.
 
@@ -43,11 +46,8 @@ This repository contains the used scripts for the analyses performed in the syst
 - submit_cumulative_constribution.sh
 - cumulative_contribution.R
 
-**Gene_metric/ensembl_annotion:** Contains the rds-objects with the used ensembl annotations. 
+**Gene_metric/ensembl_annotion:** Contains the rds-objects and sample level annotation with the used ensembl annotations. 
 
 - biotype_cache_mouse.rds
 - enemble_gene_cache_biomart.rds
-
-**Gene_metric/genes_underTissue:** Contains calculated number of UMIs and spots per gene for each sample, including a sample annotation table.
-    - annotation_gene_metric.xlsx
-    - [sample].csv
+- annotation_gene_metric.xlsx

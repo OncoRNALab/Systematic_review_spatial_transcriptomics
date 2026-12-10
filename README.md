@@ -6,6 +6,7 @@ This repository contains the used scripts for the analyses performed in the syst
 ### A. Features under tissue **surface area corrected** capture performance
 
 **Capture_performance/surface_corrected:** Contains the data and R script used to generate the visualisations.
+
     - capture_performance_data.xlsx
     - capture_performance_surface_only.Rmd
 
@@ -18,6 +19,7 @@ This repository contains the used scripts for the analyses performed in the syst
 **Platform_scripts:** Per platform, a custom script was created that calculates the number of UMIs and genes per spot as well as the number of UMIs per gene and in how many spots this gene was picked up. These scripts are located in the folder 'Platform_scripts'.
 
 **Gene_metric/gene_correlation:** Contains the scripts used to calculate the pairwise correlations between samples and summarise per platform.
+
     - submit_gene_metric.sh
     - gene_metric_matrix.R
     - heatmap_gene_metric.R
@@ -25,20 +27,24 @@ This repository contains the used scripts for the analyses performed in the syst
     - gene_metric_matrix_summary.R
 
 **Gene_metric/gene_content:** Contains the scripts used to calculate the pairwise Jaccard metric & Overlap coëfficient between samples and summarise per platform.
+
     - submit_gene_content.sh
     - gene_content_upset.R
     - submit_gene_content_summary.sh
     - gene_content_summary.R
 
 **Gene_metric/biotypes:** Contains the scripts used to calculate the average biotype composition over tissue replicates per platform.
+
     - submit_biotypes.sh
     - biotypes.R
 
 **Gene_metric/cumulative_contribution:** Contains the scripts used to calculate the ranked cumulative contribution of the UMIs per gene over tissue replicates per platform.
+
     - submit_cumulative_constribution.sh
     - cumulative_contribution.R
 
 **Gene_metric/ensembl_annotion:** Contains the rds-objects with the used ensembl annotations. 
+
     - biotype_cache_mouse.rds
     - enemble_gene_cache_biomart.rds
 

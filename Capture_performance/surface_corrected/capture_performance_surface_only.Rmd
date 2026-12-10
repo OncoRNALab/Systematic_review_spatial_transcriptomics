@@ -23,7 +23,7 @@ library(cluster)
 # Read in data
 
 ```{r}
-data <- read_xlsx("capture_performance_surface_only.xlsx",
+data <- read_xlsx("capture_performance_data.xlsx",
                   sheet="Metric_calculation",
                   range="B1:AH338")
 ```
